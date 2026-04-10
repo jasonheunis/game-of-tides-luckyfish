@@ -1,0 +1,11 @@
+.next
+node_modules
+out
+dist
+coverage
+output
+tmp
+*.log
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
